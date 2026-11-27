@@ -3,8 +3,8 @@
     "slug": "business-loans",
     "route": "/solutions/business-loans",
     "title": "Business Loans & Working Capital",
-    "headline": "Give your plans room to move.",
-    "intro": "A new contract, a larger team or a move into a new market needs cash behind it. We help you explore business borrowing around the investment, your cash flow and what the business can repay.",
+    "headline": "Finance the investment. Keep cash flow in view.",
+    "intro": "Expansion, recruitment or a larger contract can change how much cash your business needs. Explore a loan or reusable facility around the purpose, payment cycle and repayments you can support.",
     "summary": "Business loans and working-capital facilities for investment, expansion and changing cash needs.",
     "uses": [
       [
@@ -73,8 +73,8 @@
       "acquisition-finance"
     ],
     "image": "fulfilment",
-    "valueHeading": "Borrow for the way your business works.",
-    "valueIntro": "We help turn your plans into a clear borrowing requirement, then introduce relevant finance providers. Together, we look at how much you need, when repayments begin and the headroom the business needs afterwards.",
+    "valueHeading": "A borrowing requirement providers can assess.",
+    "valueIntro": "We help distinguish a one-off investment from a recurring cash gap, set out the amount and repayment case, and introduce finance providers suited to that requirement.",
     "questionsHeading": "Questions before borrowing.",
     "definitionHeading": "How business borrowing works.",
     "benefitsHeading": "Give investment and cash flow the right support.",
@@ -122,11 +122,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "The right facility follows the shape of the cash gap.",
-      "body": "A business planning a permanent capacity increase has a different need from one paying seasonal supplier costs before customers settle. The first may consider a term loan; the second may need a reusable working-capital arrangement. Each still needs a credible repayment case.",
-      "takeaway": "A temporary facility should not be relied on as permanent capital without understanding renewal, cancellation and demand rights."
-    },
+    "scenario": null,
     "primaryCta": "Discuss business borrowing",
     "enquiryHeading": "What would the funding make possible?",
     "enquiryIntro": "Tell us the purpose, broad amount and timing. You can start without selecting a loan type or preparing a full application.",
@@ -139,8 +135,8 @@
     "slug": "asset-finance",
     "route": "/solutions/asset-finance",
     "title": "Asset & Equipment Finance",
-    "headline": "More capacity. Room to grow.",
-    "intro": "The next opportunity may need a new machine, a larger fleet or better equipment. We help you explore buying, leasing or refinancing while keeping the cash your business needs to operate in view.",
+    "headline": "Add equipment. Preserve cash for the business.",
+    "intro": "A new machine or a larger fleet can increase capacity without using the full purchase price from cash reserves. Explore buying, leasing or refinancing around the equipment’s job and your operating budget.",
     "summary": "Buy, lease or refinance equipment while planning the cash needed to run the business.",
     "uses": [
       [
@@ -211,8 +207,8 @@
       "vendor-finance"
     ],
     "image": "industry",
-    "valueHeading": "Connect the equipment with the funding behind it.",
-    "valueIntro": "We connect the equipment decision with the funding behind it. Tell us what the asset will do for your business; we help compare ownership, use and repayment requirements and introduce relevant providers.",
+    "valueHeading": "The equipment decision and the finance, considered together.",
+    "valueIntro": "Bring us the equipment requirement and how you intend to use it. We help distinguish purchase, lease and refinance options, clarify the payment and ownership priorities, and make focused provider introductions.",
     "questionsHeading": "Questions about equipment funding.",
     "definition": "Asset finance helps a business acquire or use equipment through an agreement linked to the asset. It can also release available equity from equipment already owned. The right starting point is whether you want to buy, lease or refinance.",
     "benefits": [
@@ -265,11 +261,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "One equipment business. Different funding needs.",
-      "body": "An equipment company may buy machines for its hire fleet, hold other units for sale and offer buyers a finance introduction. Those activities should be assessed separately: a fleet agreement does not automatically cover sale stock or a customer-finance programme.",
-      "takeaway": "Tell us how each asset will be used. We can start with the business model rather than ask you to select a product first."
-    },
+    "scenario": null,
     "primaryCta": "Discuss equipment finance",
     "enquiryHeading": "What equipment will move your business forward?",
     "enquiryIntro": "A purchase, a fleet investment or cash tied up in existing machinery: tell us the goal and we will help identify the next conversation.",
@@ -288,8 +280,8 @@
     "slug": "hire-purchase",
     "route": "/solutions/hire-purchase",
     "title": "Hire Purchase",
-    "headline": "Build capacity. Work towards ownership.",
-    "intro": "Invest in the equipment you plan to keep, with the purchase cost spread over an agreed term. We help you explore hire purchase around the asset, your contribution and repayments the business can support.",
+    "headline": "Invest in equipment you intend to own.",
+    "intro": "Spread the purchase cost of machinery, vehicles or equipment over an agreed term. Hire purchase gives you use of the asset while you work towards ownership, subject to completing the agreement.",
     "summary": "Spread an equipment purchase over time, with ownership following completion of the agreement.",
     "uses": [
       [
@@ -358,8 +350,8 @@
       "vehicle-finance"
     ],
     "image": "industry",
-    "valueHeading": "Make the purchase work for the business.",
-    "valueIntro": "We help you take the purchase from a supplier quote to a clear finance requirement. That includes the deposit, payment profile and any final sum, so the conversation is about the full commitment and the capacity it creates.",
+    "valueHeading": "Turn the supplier quote into a finance requirement.",
+    "valueIntro": "We help put the asset, deposit, regular payments and any final sum into one clear brief for finance providers. You can assess the purchase against the cash the business needs to keep operating.",
     "questionsHeading": "Questions before buying through finance.",
     "definition": "Hire purchase spreads the cost of a specific asset over an agreed period. The funding provider owns it during the agreement; your business uses it and makes the payments. Once all sums due and any purchase-option fee are paid, ownership can pass to you.",
     "benefits": [
@@ -405,11 +397,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "A machine for a new contract",
-      "body": "A manufacturer wins repeat work that needs an additional machine. Instead of committing the full purchase price at once, it explores HP with an initial contribution and payments over time. It budgets for servicing and insurance as well as the finance.",
-      "takeaway": "The term should reflect expected use and repayment capacity. Any balloon needs its own repayment plan."
-    },
+    "scenario": null,
     "primaryCta": "Discuss a purchase",
     "enquiryHeading": "What are you planning to buy?",
     "enquiryIntro": "Tell us the asset, approximate price and timing. You do not need a completed application to start.",
@@ -428,21 +416,21 @@
     "slug": "equipment-leasing",
     "route": "/solutions/equipment-leasing",
     "title": "Equipment Leasing",
-    "headline": "Equip the business for what comes next.",
-    "intro": "Put productive equipment to work through regular rentals. We help you explore a lease around how long you need the asset, how you will use it and what happens when the agreement ends.",
+    "headline": "Use the equipment. Spread the cost.",
+    "intro": "Equip the business through regular rentals while the provider retains ownership. Start with how long you need the asset, the work it must do and your plans when the lease ends.",
     "summary": "Use business equipment through regular rentals, with clear responsibilities and end-of-term choices.",
     "uses": [
       [
-        "Finance lease",
-        "The provider owns the equipment while the business uses it. The business typically carries much of the operating risk and responsibility."
+        "Keep equipment in productive use",
+        "Rent machinery or equipment for the period it supports your contracts or operations. Agree usage and maintenance responsibilities."
       ],
       [
-        "A lease with residual value",
-        "Some leases price rentals around the value expected to remain in the asset at the end. Check how that value affects payments and who carries the risk if it changes."
+        "Plan for replacement",
+        "Consider when the asset will need replacing and how return, continued use or a new agreement would work."
       ],
       [
-        "Planned replacement",
-        "A lease can support an equipment replacement cycle, but renewal, return and replacement are contractual choices rather than automatic entitlements."
+        "Assess the rental structure",
+        "Compare initial and ongoing rentals with the equipment’s expected value at the end. Understand who carries the risk if that value changes."
       ]
     ],
     "steps": [
@@ -498,8 +486,8 @@
       "vehicle-finance"
     ],
     "image": "supplier",
-    "valueHeading": "Start with the equipment’s working life.",
-    "valueIntro": "We help connect the lease to the job the equipment needs to do. Expected use, maintenance, replacement plans and end-of-term obligations form the basis for a relevant provider conversation.",
+    "valueHeading": "A lease brief built around how you use the asset.",
+    "valueIntro": "We help set out the equipment, expected use and replacement plans before introducing providers. That gives the discussion a practical focus: rentals, responsibilities and what happens at the end.",
     "questionsHeading": "Questions before choosing a lease.",
     "definition": "Equipment leasing lets a business use an asset in return for regular rentals while the provider retains legal ownership. The type of lease determines how the asset’s value, operating responsibilities and end-of-term choices are handled.",
     "benefits": [
@@ -550,11 +538,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "Equipment for a defined operating period",
-      "body": "A business needs equipment for a multi-year programme but expects its needs to change afterwards. It compares a finance lease with a residual value structure, looking at rentals, usage limits, maintenance and the cost of returning the equipment.",
-      "takeaway": "The label alone does not determine the outcome. Compare the written end-of-term conditions and take accounting advice on the specific agreement."
-    },
+    "scenario": null,
     "primaryCta": "Discuss equipment leasing",
     "enquiryHeading": "What capability do you need, and for how long?",
     "enquiryIntro": "Share the asset, expected use and how long you need it. We can help frame the questions behind the lease choice.",
@@ -573,8 +557,8 @@
     "slug": "asset-refinance",
     "route": "/solutions/asset-refinance",
     "title": "Asset Refinance",
-    "headline": "Put existing assets behind your next move.",
-    "intro": "The machinery working in your business may also hold value you could release. We help you explore refinance around the cash you need, the equipment you want to keep using and the repayments that follow.",
+    "headline": "Release cash from equipment already at work.",
+    "intro": "Machinery, vehicles and equipment may hold value you can release while continuing to use them. Explore the cash available after existing finance and costs, alongside the new repayments.",
     "summary": "Explore releasing available equity from equipment already working in your business.",
     "uses": [
       [
@@ -643,8 +627,8 @@
       "hire-purchase"
     ],
     "image": "industry",
-    "valueHeading": "Understand the cash you could put to work.",
-    "valueIntro": "We help bring asset values, existing finance and your plans together before a provider approach. The useful figure is the cash left after settlement and costs, considered alongside the new payment commitment.",
+    "valueHeading": "Understand the cash release, not just the asset value.",
+    "valueIntro": "We bring the assets, existing debt and cash requirement into one provider brief. The focus is what the business could receive after settlement and costs, and whether the new commitment works for trading.",
     "questionsHeading": "Questions about releasing asset value.",
     "definition": "Asset refinance uses value in machinery, vehicles or equipment to raise business funds while the asset remains in use. The amount available depends on the provider’s valuation, existing finance and transaction costs—not simply what the asset originally cost.",
     "benefits": [
@@ -713,8 +697,8 @@
     "slug": "vehicle-finance",
     "route": "/solutions/vehicle-finance",
     "title": "Vehicle & Fleet Finance",
-    "headline": "Put your next opportunity on the road.",
-    "intro": "A new delivery route, another team or a growing fleet needs vehicles that fit the job. We help you compare purchase and hire options around usage, cash flow and replacement plans.",
+    "headline": "Finance the vehicles your contracts depend on.",
+    "intro": "One van or a growing fleet: compare buying and hiring around the job, expected mileage and replacement cycle. Keep running costs and any specialist conversions in the same budget.",
     "summary": "Purchase and hire options for business vehicles, from a single van to an operational fleet.",
     "uses": [
       [
@@ -783,8 +767,8 @@
       "asset-refinance"
     ],
     "image": "fleet",
-    "valueHeading": "Bring the fleet plan and funding together.",
-    "valueIntro": "We help turn vehicle specifications and operating needs into a focused funding enquiry. Ownership, mileage, specialist conversions and replacement timing all matter to the arrangement you choose.",
+    "valueHeading": "A funding enquiry grounded in your fleet plan.",
+    "valueIntro": "We turn vehicle specifications, usage and delivery dates into a focused enquiry for providers. Ownership preferences, maintenance needs and replacement timing shape the introduction.",
     "questionsHeading": "Questions about your next vehicle or fleet.",
     "definition": "Vehicle finance helps a business buy or hire cars, vans and commercial vehicles. The choice depends on whether you want ownership, a planned replacement cycle or use of a vehicle for an agreed period and mileage.",
     "benefits": [
@@ -830,11 +814,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "A growing delivery operation",
-      "body": "A business needs additional vans for a new customer contract. It compares buying through HP with hiring for a defined period. Expected mileage, contract length and the possibility of keeping the vehicles afterwards shape the choice.",
-      "takeaway": "Ordinary fleet finance is different from funding a business that rents vehicles to others. Tell us the use before a provider approach."
-    },
+    "scenario": null,
     "primaryCta": "Discuss your vehicle plans",
     "enquiryHeading": "What does your business need on the road?",
     "enquiryIntro": "Tell us what you need, how the vehicles will be used and whether ownership matters. We can help you explore the relevant funding route.",
@@ -923,8 +903,8 @@
       "trade-import-finance"
     ],
     "image": "fulfilment",
-    "valueHeading": "Keep the payment cycle from setting the pace.",
-    "valueIntro": "We help you explore invoice finance around your sales ledger, customer terms and the cash needed to keep trading. We then introduce relevant providers, with factoring and discounting considered alongside how you manage collections.",
+    "valueHeading": "Funding built around your sales ledger.",
+    "valueIntro": "We help describe the cash gap, customer payment terms and collection arrangements before introducing invoice-finance providers. Factoring and discounting are considered against how your business manages its customers and cash.",
     "questionsHeading": "Questions about funding unpaid invoices.",
     "definition": "Invoice finance provides working capital against eligible unpaid business invoices. Instead of waiting for the customer’s full payment, the business receives an agreed advance; the remaining balance is normally released after collection, less the advance and charges.",
     "benefits": [
@@ -993,8 +973,8 @@
     "slug": "stock-dealer-finance",
     "route": "/solutions/stock-dealer-finance",
     "title": "Stock & Dealer Finance",
-    "headline": "Have the stock ready for the next sale.",
-    "intro": "The right equipment needs to be available when a buyer is ready. Explore funding for eligible sale stock and demonstrators, with a facility built around how you buy, hold and sell individual units.",
+    "headline": "Keep stock available. Keep cash for trading.",
+    "intro": "Having the right unit ready can make the difference when a buyer calls. Explore finance for eligible dealer stock and demonstrators, with repayment linked to sales and agreed stock-holding limits.",
     "summary": "Funding for eligible dealer inventory and demonstrators held for sale.",
     "uses": [
       [
@@ -1063,8 +1043,8 @@
       "asset-finance"
     ],
     "image": "stock",
-    "valueHeading": "Connect purchasing capacity with the sales cycle.",
-    "valueIntro": "We help set out the stock requirement and introduce relevant finance providers. Resale units, demonstrators and rental fleets need different treatment; the plan must also account for stock that takes longer to sell.",
+    "valueHeading": "Separate the stock requirement from the fleet.",
+    "valueIntro": "We set out what you buy, how long units stay in stock and how they are sold or demonstrated. That helps target the provider discussion and distinguish sale inventory from equipment hired out long term.",
     "questionsHeading": "Questions about funding your stock.",
     "definition": "Stock finance, often called floorplan or unit stocking finance, funds eligible equipment held by a dealer for sale or demonstration. Individual units support the borrowing, with repayment linked to sales and other agreed triggers.",
     "benefits": [
@@ -1110,11 +1090,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "Buying stock before the next sale",
-      "body": "A machinery dealer buys several units expected to sell over the coming months. Each eligible unit is funded and tracked. On a sale, the related finance is cleared under the agreement; slower-moving units may require staged repayments before they sell.",
-      "takeaway": "Those staged reductions are sometimes called curtailments. The business must be able to meet them even when sales take longer than expected."
-    },
+    "scenario": null,
     "primaryCta": "Discuss stock finance",
     "enquiryHeading": "What stock would help you meet demand?",
     "enquiryIntro": "Tell us what equipment you sell, typical unit values and how long stock is usually held. We can help distinguish stocking from fleet and customer-finance needs.",
@@ -1133,8 +1109,8 @@
     "slug": "trade-import-finance",
     "route": "/solutions/trade-import-finance",
     "title": "Trade & Import Finance",
-    "headline": "Pay suppliers. Keep the opportunity moving.",
-    "intro": "A confirmed order can still leave a gap between paying for goods and receiving customer cash. We help you explore transaction-led finance around the purchase, shipment and expected receipts.",
+    "headline": "Pay for the goods before customers pay you.",
+    "intro": "A confirmed order can leave a cash gap while you pay suppliers, ship goods and wait for customer receipts. Explore finance around the stages of that transaction and the cash needed between them.",
     "summary": "Funding around eligible supplier payments and the journey from goods purchase to customer receipts.",
     "uses": [
       [
@@ -1203,8 +1179,8 @@
       "business-loans"
     ],
     "image": "trade",
-    "valueHeading": "Bring the whole trading cycle into view.",
-    "valueIntro": "We help map the purchase and repayment cycle before approaching relevant providers. Supplier terms, shipment stages and customer receipts need to work together, including the cash required if delivery takes longer.",
+    "valueHeading": "One view of the purchase-to-payment cycle.",
+    "valueIntro": "We map supplier payments, shipment and customer receipts into a clear funding brief. Providers can then assess the relevant stages, documentation and repayment source, including what changes if delivery is delayed.",
     "questionsHeading": "Questions about trade and imports.",
     "definition": "Trade and import finance can bridge an eligible goods purchase between paying a supplier and receiving customer cash. The facility is assessed around a documented transaction, its counterparties and the way it will be repaid.",
     "benefits": [
@@ -1250,11 +1226,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "Goods in transit. Cash still outstanding.",
-      "body": "An equipment reseller must settle a supplier invoice before the final customer pays. It maps the supplier payment, shipping documents, customs process, delivery and expected receipt. Funding is assessed against those stages, not just the purchase order value.",
-      "takeaway": "Supplier terms, documentation, currency exposure and delivery delays all affect the cash needed. Funding should be assessed around the whole transaction."
-    },
+    "scenario": null,
     "primaryCta": "Discuss a supplier-payment gap",
     "enquiryHeading": "Where does the supplier-payment gap begin?",
     "enquiryIntro": "Start with the goods, supplier location, amount and timing. We will help establish whether a trade, stock or asset-finance conversation is the relevant next step.",
@@ -1274,7 +1246,7 @@
     "route": "/solutions/acquisition-finance",
     "title": "Acquisition & Buyout Finance",
     "headline": "Fund the acquisition. Think beyond completion.",
-    "intro": "The purchase price is only the beginning. We help you explore funding for an acquisition or management buyout with working capital, investment and the business after completion firmly in view.",
+    "intro": "The purchase price is only the beginning. Explore acquisition or management-buyout finance with transaction costs, integration and the cash needed after completion firmly in view.",
     "summary": "Funding structures for business acquisitions and management buyouts, including post-completion cash needs.",
     "uses": [
       [
@@ -1343,8 +1315,8 @@
       "/solutions/growth-and-ownership-capital"
     ],
     "image": "team",
-    "valueHeading": "Build a funding plan for the business you are buying.",
-    "valueIntro": "We help connect the transaction with a realistic capital requirement and relevant providers. That means considering the purchase, costs, debt settlement and operating cash together. Separately commissioned modelling or transaction support can strengthen the case where needed.",
+    "valueHeading": "A capital requirement that includes life after completion.",
+    "valueIntro": "We bring purchase consideration, costs, existing debt and operating cash into one funding brief, then introduce providers around the transaction. Financial modelling and transaction support can be commissioned separately with an agreed scope and fee.",
     "questionsHeading": "Questions about acquisitions and buyouts.",
     "definition": "Acquisition finance funds the purchase of a business or an ownership transaction such as a management buyout. It may combine debt, buyer equity and agreed seller funding, with the structure shaped by the business’s earnings, assets and cash needs after completion.",
     "benefits": [
@@ -1413,8 +1385,8 @@
     "slug": "asset-based-lending",
     "route": "/solutions/asset-based-lending",
     "title": "Asset Based Lending",
-    "headline": "Put more of your asset base to work.",
-    "intro": "Cash tied up in invoices, stock, machinery and property can limit the next business move. Explore a combined funding structure around eligible assets and the operating headroom your plans need.",
+    "headline": "Bring your business assets into one funding plan.",
+    "intro": "Invoices, stock, machinery and property may support more than separate facilities. Explore a combined structure for working capital, growth or an acquisition, based on the assets a provider can fund.",
     "summary": "Combined funding against eligible receivables, stock, equipment or property.",
     "uses": [
       [
@@ -1483,8 +1455,8 @@
       "acquisition-finance"
     ],
     "image": "fulfilment",
-    "valueHeading": "Connect the asset base to the bigger plan.",
-    "valueIntro": "We help bring your assets, current facilities and funding objective into one coherent case for relevant providers. The aim is a workable structure that supports trading after the funds are drawn.",
+    "valueHeading": "An asset picture providers can assess together.",
+    "valueIntro": "We bring your asset base, existing facilities and funding objective into a single brief. The provider discussion focuses on usable cash, security priorities and the headroom the business needs after drawing funds.",
     "questionsHeading": "Questions about a combined asset facility.",
     "definition": "Asset Based Lending, or ABL, brings eligible business assets into a structured funding package. Receivables and inventory can support changing availability, while equipment or property may support additional term borrowing within the agreed structure.",
     "benefits": [
@@ -1531,11 +1503,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "One structure across a business’s assets",
-      "body": "A growing distributor has cash tied up in invoices and stock, as well as owned machinery. An ABL proposal assesses each eligible asset class and existing security. Some availability changes with the trading assets; other borrowing may have scheduled repayments.",
-      "takeaway": "The borrowing base is the agreed calculation of eligible assets and advances, after reserves. Asset book values are not the same as cash a lender will release."
-    },
+    "scenario": null,
     "primaryCta": "Discuss a combined funding requirement",
     "enquiryHeading": "What would a combined facility help you do?",
     "enquiryIntro": "Tell us the funding purpose, the types of assets held and any existing lending. We can start without valuations or a full data room.",
@@ -1555,7 +1523,7 @@
     "route": "/solutions/vendor-finance",
     "title": "Finance for Your Customers",
     "headline": "Help customers turn buying plans into orders.",
-    "intro": "When a buyer wants the equipment but needs to spread its cost, finance can be part of the conversation. We help equipment sellers explore a route for introducing business customers to relevant funding providers.",
+    "intro": "A buyer may want the equipment but need to spread the cost. Explore how a finance introduction could support your sales process, from the supplier quote to the buyer’s funding assessment.",
     "summary": "A route for equipment sellers to introduce business buyers to external purchase or lease finance.",
     "uses": [
       [
@@ -1624,8 +1592,8 @@
       "equipment-leasing"
     ],
     "image": "supplier",
-    "valueHeading": "Make finance a clear part of the buying conversation.",
-    "valueIntro": "We help define how a customer introduction could fit your sales process, from the equipment quote to buyer contact. Product access, responsibilities and communication are agreed before any ongoing arrangement is offered to customers.",
+    "valueHeading": "A practical route from equipment enquiry to finance introduction.",
+    "valueIntro": "We help define the assets, buyers and handover process for provider discussions. Access, responsibilities and communications are agreed before an ongoing arrangement is presented to customers.",
     "questionsHeading": "Questions about offering customer finance.",
     "definition": "Customer finance lets an equipment seller introduce a business buyer to an external finance provider. The buyer may use hire purchase or leasing to spread the purchase cost. The seller supplies the equipment; the provider assesses the buyer and sets any finance terms.",
     "benefits": [
@@ -1671,11 +1639,7 @@
         ]
       ]
     },
-    "scenario": {
-      "title": "From an equipment enquiry to a funding assessment",
-      "body": "A buyer is interested in a machine but wants to spread its cost. The seller provides the specification and quote. With the buyer’s agreement, a funding introduction follows. The provider assesses the buyer; a sale only progresses under the agreed documentation, delivery and payment conditions.",
-      "takeaway": "The seller should not describe a pending application as approval or assume payout before acceptance conditions are met."
-    },
+    "scenario": null,
     "primaryCta": "Discuss customer finance",
     "enquiryHeading": "Could finance support the equipment you sell?",
     "enquiryIntro": "Tell us what you sell, who buys it and your typical transaction size. We can discuss the basis for an arrangement before you advertise one.",

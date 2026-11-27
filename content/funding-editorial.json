@@ -3,8 +3,8 @@
     "slug": "credit",
     "route": "/solutions/business-funding",
     "title": "Business Funding",
-    "headline": "Funding for the plans taking shape.",
-    "intro": "More demand, a new contract or investment in the business can change how much cash you need. We help you find a useful starting point across borrowing, asset and working-capital options.",
+    "headline": "Know the cash gap. Find the funding route.",
+    "intro": "You may need money for growth without knowing which facility fits. Start with where cash is needed, when it returns and whether the requirement is a one-off investment or part of everyday trading.",
     "summary": "Explore business funding around cash flow, investment and your next commercial move.",
     "uses": [
       [
@@ -80,8 +80,8 @@
       "trade-import-finance"
     ],
     "image": "fulfilment",
-    "valueHeading": "Start with the plan. We’ll help with the funding route.",
-    "valueIntro": "You do not need to arrive with a product name. We help clarify where the money is needed and how it will be repaid, then arrange relevant provider introductions with your agreement.",
+    "valueHeading": "Turn an open question into a focused enquiry.",
+    "valueIntro": "We help distinguish trading cash, equipment expenditure and transaction funding, then identify the appropriate provider conversation. You can begin with the business requirement rather than choosing a product.",
     "questionsHeading": "Questions about finding a funding route.",
     "primaryCta": "Discuss your business funding",
     "enquiryHeading": "What do you want the funding to make possible?",
@@ -147,8 +147,8 @@
     "slug": "bridging-loans",
     "route": "/solutions/bridging-loans",
     "title": "Bridging Loans",
-    "headline": "Keep the next step in sight.",
-    "intro": "An opportunity and the funds to pursue it do not always arrive together. Explore short-term business funding around the gap, the actual deadline and a credible plan to repay it.",
+    "headline": "Bridge a temporary gap with a clear repayment plan.",
+    "intro": "A purchase, payment or transaction can fall due before the expected funds arrive. Explore short-term business funding around the gap, the deadline and evidence of how it will be repaid.",
     "summary": "Short-term funding for a defined business gap, assessed around a credible repayment plan.",
     "uses": [
       [
@@ -223,8 +223,8 @@
       "acquisition-finance"
     ],
     "image": "architecture",
-    "valueHeading": "Focus the conversation on what must happen next.",
-    "valueIntro": "We help set out the gap, the deadline and the proposed exit, then explore relevant provider introductions. A property purchase, a trading requirement and a business awaiting investment need different assessments; we help establish the right starting point.",
+    "valueHeading": "Identify the facility behind the temporary need.",
+    "valueIntro": "We clarify the gap and repayment event before exploring provider introductions. Property-backed bridging, trading finance and funding ahead of an investment round need different assessments; we help establish which conversation fits.",
     "questionsHeading": "Your bridging questions, answered.",
     "primaryCta": "Discuss your bridging requirement",
     "enquiryHeading": "What is the gap you need to bridge?",
@@ -272,11 +272,7 @@
       ]
     },
     "stepsHeading": "Start with the gap. Test the repayment.",
-    "scenario": {
-      "title": "The purchase date comes before the expected receipt.",
-      "body": "A business has a time-sensitive purchase and expects funds from a separate transaction. A short-term requirement is assessed around the evidence for that receipt, any security and the cost of a delay. The expected date alone does not establish that a bridge is available.",
-      "takeaway": "The important question is not just how to obtain the cash, but how the business would repay if the expected event changed."
-    },
+    "scenario": null,
     "compact": false,
     "optionsHeading": "What needs to happen before the next funds arrive?",
     "commitmentsHeading": "Understand the cost and the way out.",
@@ -289,8 +285,8 @@
     "slug": "real-estate",
     "route": "/solutions/property-finance",
     "title": "Property Finance",
-    "headline": "Finance the property. Bring the plan to life.",
-    "intro": "New premises, a development or a refinance can open the way for your next stage. We help you explore property finance around the asset, the project and how the borrowing will be repaid.",
+    "headline": "Buy premises. Develop property. Refinance an asset.",
+    "intro": "A depot to operate from, a development to deliver or borrowing to replace: the property’s purpose shapes the finance. Explore the structure around your contribution, project costs and repayment plan.",
     "summary": "Funding for commercial premises, property development and refinancing.",
     "uses": [
       [
@@ -363,8 +359,8 @@
       "asset-based-lending"
     ],
     "image": "architecture",
-    "valueHeading": "Connect the property vision with a practical funding case.",
-    "valueIntro": "We help bring the property, costs, own contribution and timetable into a clear requirement for relevant providers. Acquisition, development and refinancing each need a different approach, with legal and valuation work handled by the appropriate professionals.",
+    "valueHeading": "A property brief with the costs and timetable together.",
+    "valueIntro": "We bring the property, contribution, project costs and funding deadline into one requirement for provider introductions. Valuation, legal work and technical assessments remain with the appropriate professionals.",
     "questionsHeading": "Questions about your property plans.",
     "primaryCta": "Discuss your property project",
     "enquiryHeading": "What are you planning for the property?",
@@ -416,11 +412,7 @@
       ]
     },
     "stepsHeading": "Connect the project, the conditions and the drawdown.",
-    "scenario": {
-      "title": "A growing operator needs its own depot.",
-      "body": "A business considers buying the depot it currently rents. Its funding discussion looks at the price, deposit, valuation and ability to meet repayments from trading. Planned works and transaction costs are included rather than treated as an afterthought.",
-      "takeaway": "A development with a sale exit is a different requirement from premises held for long-term business use."
-    },
+    "scenario": null,
     "compact": false,
     "optionsHeading": "Where are you in the property plan?",
     "commitmentsHeading": "Know the contribution, conditions and exit.",
@@ -433,8 +425,8 @@
     "slug": "private-equity",
     "route": "/solutions/growth-and-ownership-capital",
     "title": "Equity & Growth Capital",
-    "headline": "Capital for growth. A new chapter for ownership.",
-    "intro": "Grow the company, make an acquisition or change who owns the business. We help you explore equity investment around the opportunity and what it means for the shareholders involved.",
+    "headline": "Fund growth. Shape the future of ownership.",
+    "intro": "Expansion, an acquisition or a shareholder exit can require different kinds of equity transaction. Explore where the investment should go and what an incoming investor would mean for the business and its owners.",
     "summary": "Equity investment for company growth, acquisitions and changes in ownership.",
     "uses": [
       [
@@ -507,15 +499,15 @@
       "ventures"
     ],
     "image": "team",
-    "valueHeading": "Bring the growth plan and shareholder goals together.",
-    "valueIntro": "We help clarify where the capital should go, the role of an investor and the ownership priorities behind the transaction. Relevant introductions follow that brief. Investor materials and ownership scenarios can be commissioned separately where preparation is needed.",
+    "valueHeading": "Align the investment brief with shareholder priorities.",
+    "valueIntro": "We clarify capital for the company, proceeds for selling shareholders and the role sought from an investor before exploring introductions. Investor materials and ownership scenarios are separately commissioned where needed.",
     "questionsHeading": "Questions about growth and ownership.",
     "primaryCta": "Discuss growth or ownership capital",
     "enquiryHeading": "What should the next investment make possible?",
     "enquiryIntro": "Share the business stage, growth or ownership objective and broad capital need. We can start without a valuation or confidential investor pack.",
     "definition": "Equity funding gives an investor an ownership interest in return for capital. New shares can fund the company; a sale of existing shares can provide liquidity to shareholders. Some transactions combine both, so where the money goes matters as much as the headline valuation.",
     "definitionHeading": "Where does the money go, and what changes about ownership?",
-    "benefitsHeading": "Fund the next chapter with ownership in view.",
+    "benefitsHeading": "Fund growth with ownership in view.",
     "benefits": [
       [
         "Back the growth plan",
@@ -573,8 +565,8 @@
     "slug": "ventures",
     "route": "/solutions/venture-funding",
     "title": "Venture Funding",
-    "headline": "Turn the next milestone into a funding case.",
-    "intro": "Build the product, demonstrate demand or scale a working model. We help you connect the next round with the evidence, resources and runway needed to move your company forward.",
+    "headline": "Raise for the milestone that moves the company forward.",
+    "intro": "Build the product, demonstrate demand or scale a working model. Connect the round with a costed milestone, credible evidence and enough runway to deliver it.",
     "summary": "Investment for scalable companies, framed around stage, commercial evidence and the next milestone.",
     "uses": [
       [
@@ -647,8 +639,8 @@
       "business-loans"
     ],
     "image": "founders",
-    "valueHeading": "Give the vision a clear investment proposition.",
-    "valueIntro": "We help explain what the round needs to achieve and why the company is ready for the conversation. We explore relevant investor introductions; financial models and investor materials can be commissioned separately to support the raise.",
+    "valueHeading": "A focused investor brief, starting with the evidence.",
+    "valueIntro": "We help clarify the company’s stage, round objective and evidence for growth before exploring investor introductions. Financial models and investor materials can be commissioned separately; the initial conversation starts with the business.",
     "questionsHeading": "Questions before raising venture capital.",
     "primaryCta": "Discuss your next funding round",
     "enquiryHeading": "What does your next round need to achieve?",
@@ -696,11 +688,7 @@
       ]
     },
     "stepsHeading": "Connect the evidence, the round and the runway.",
-    "scenario": {
-      "title": "More revenue is an outcome. The funding plan needs the detail.",
-      "body": "A company raising to scale separates recruitment, product development, sales expenditure and delivery capacity. Its forecast shows the expected cash burn and time needed to test the growth assumptions. It also considers the runway if customer acquisition is slower.",
-      "takeaway": "The funding amount should follow a costed milestone and cash plan, not only the valuation the founders hope to achieve."
-    },
+    "scenario": null,
     "compact": false,
     "optionsHeading": "Which milestone will the round fund?",
     "commitmentsHeading": "Protect room for the next stage.",
@@ -713,8 +701,8 @@
     "slug": "special-situations",
     "route": "/solutions/complex-funding",
     "title": "Complex Funding",
-    "headline": "A clear way into a complex funding decision.",
-    "intro": "A lender change, an acquisition or an approaching repayment date can bring several decisions together. We help clarify the funding requirement, existing obligations and actions needed to take the case forward.",
+    "headline": "Several funding decisions. One clear starting point.",
+    "intro": "A lender change, approaching repayment or complex transaction can bring several parties and deadlines together. Start by separating the capital need from the consents, information and specialist advice required.",
     "summary": "A starting point for funding requirements involving unusual structures, deadlines or several stakeholders.",
     "uses": [
       [
@@ -788,8 +776,8 @@
       "bridging-loans"
     ],
     "image": "team",
-    "valueHeading": "Make the next action clear.",
-    "valueIntro": "We help you explain the commercial plan, existing obligations and decisions that must line up before a provider approach. Where legal, restructuring or insolvency questions arise, appropriately qualified advisers need to lead that work.",
+    "valueHeading": "Establish what can move forward—and what needs resolving first.",
+    "valueIntro": "We help assemble the commercial plan, current obligations and stakeholder decisions before a provider approach. Where legal, restructuring or insolvency questions arise, appropriately qualified advisers lead that work.",
     "questionsHeading": "Questions about a complex requirement.",
     "primaryCta": "Discuss the requirement and deadline",
     "enquiryHeading": "What needs resolving, and by when?",
@@ -850,8 +838,8 @@
     "slug": "tech-opportunities",
     "route": "/solutions/technology-funding",
     "title": "Technology Finance",
-    "headline": "Put better technology behind your plans.",
-    "intro": "Modernise systems, automate a process or add new capability. We help you explore funding for the investment while keeping implementation costs and the cash needed to run the business in view.",
+    "headline": "Finance the technology—and plan for putting it to work.",
+    "intro": "Replace ageing systems, automate production or add digital capability. Separate the equipment purchase from software, implementation and running costs so the funding discussion reflects the whole project.",
     "summary": "Funding for eligible technology equipment and separately assessed software or implementation expenditure.",
     "uses": [
       [
@@ -863,8 +851,8 @@
         "Separate licences, integration, training and ongoing service costs; eligibility depends on the actual facility."
       ],
       [
-        "Technology-company growth",
-        "If you are raising capital to build or grow a technology company, start with its stage, customers and next milestone. Venture or growth capital may be the more relevant conversation."
+        "Installation and adoption",
+        "Budget for migration, training and a period of overlap with existing systems. These costs may need a different funding route from the hardware."
       ]
     ],
     "steps": [
@@ -895,8 +883,8 @@
         "Clarify ownership or end-of-term options for assets and the conditions of any borrowing."
       ],
       [
-        "Company capital",
-        "A startup round introduces different ownership, investor and runway considerations from equipment finance."
+        "Ongoing costs",
+        "Allow for subscriptions, support and future upgrades alongside the finance payments. An asset agreement may not cover these costs."
       ]
     ],
     "prepare": [
@@ -926,8 +914,8 @@
       "ventures"
     ],
     "image": "technology",
-    "valueHeading": "Move from a technology plan to a clear funding requirement.",
-    "valueIntro": "We help separate equipment, software, integration and running costs, then explore relevant provider introductions. The funding case should reflect when the technology becomes useful and when the business can support repayments.",
+    "valueHeading": "A technology budget providers can assess.",
+    "valueIntro": "We separate equipment, software and implementation costs, then explore provider introductions for the requirement. The brief includes when the technology becomes productive and how repayments fit the business’s cash flow.",
     "questionsHeading": "Questions about technology investment.",
     "primaryCta": "Discuss your technology investment",
     "enquiryHeading": "What will the technology help your business do?",
@@ -979,11 +967,7 @@
       ]
     },
     "stepsHeading": "Cost the purchase and the change around it.",
-    "scenario": {
-      "title": "A new system needs more than a hardware budget.",
-      "body": "A business replaces ageing infrastructure as part of a wider systems project. It separates equipment, software, migration and training. The funding discussion considers which costs a provider can support while the cash forecast allows for implementation and a period of overlap.",
-      "takeaway": "Do not assume every item in a project quote is financed under the same agreement or that savings begin immediately."
-    },
+    "scenario": null,
     "compact": false,
     "optionsHeading": "What capability are you investing in?",
     "commitmentsHeading": "Match the commitment to implementation.",
@@ -996,21 +980,21 @@
     "slug": "double-impact",
     "route": "/solutions/sustainability-and-impact",
     "title": "Sustainability & Impact",
-    "headline": "Put capital behind a more sustainable business.",
-    "intro": "Cleaner equipment, more efficient operations or an impact-led growth plan: progress needs a commercial case as well as a clear purpose. We help connect the investment with relevant funding options.",
+    "headline": "Invest in more efficient operations. Fund a purposeful business.",
+    "intro": "An equipment upgrade and an impact-led company raise need different funding conversations. Start with the investment, the commercial case and the improvement you intend to deliver.",
     "summary": "Funding conversations for cleaner operating assets and businesses with an environmental or social purpose.",
     "uses": [
       [
-        "Improve your operations",
-        "Cost an efficiency or cleaner-equipment investment alongside installation and delivery assumptions."
+        "Upgrade operating assets",
+        "Explore finance for eligible cleaner vehicles, energy assets or efficiency equipment, including installation in the project budget."
       ],
       [
-        "Grow an impact-led business",
-        "Connect the growth model, capital requirement and intended environmental or social outcome."
+        "Grow an impact-led company",
+        "Set out the business model, use of funds and intended environmental or social outcome for a debt or equity discussion."
       ],
       [
-        "Define the evidence",
-        "Identify the baseline, measurement method and what the investment could reasonably change."
+        "Evidence the improvement",
+        "Use a defined starting point and realistic assumptions to explain what the investment could change. Confirm any provider reporting requirements."
       ]
     ],
     "steps": [
@@ -1071,8 +1055,8 @@
       "private-equity"
     ],
     "image": "sustainability",
-    "valueHeading": "Connect the intended improvement with the capital behind it.",
-    "valueIntro": "We help distinguish an operating investment from company growth capital, then build a clear requirement for relevant introductions. Project costs, delivery assumptions and evidence of the intended benefit belong together. Technical assessments remain with the appropriate specialists.",
+    "valueHeading": "A funding brief that connects purpose with economics.",
+    "valueIntro": "We distinguish operating expenditure from company growth capital, then set out the costs, delivery assumptions and intended benefit for provider introductions. Technical performance and impact assessments remain with the appropriate specialists.",
     "questionsHeading": "Questions about sustainability and impact.",
     "primaryCta": "Discuss your investment or impact plan",
     "enquiryHeading": "What improvement do you want to put into action?",
@@ -1124,11 +1108,7 @@
       ]
     },
     "stepsHeading": "Put the economics and the intended outcome together.",
-    "scenario": {
-      "title": "An energy investment still needs a cash-flow plan.",
-      "body": "A business considers solar and storage for its premises. The business case includes equipment, installation, site requirements and operating assumptions. The funding discussion assesses the actual investment; the model tests a range of output, usage and price assumptions.",
-      "takeaway": "Finance does not itself prove savings or impact. Grants, discounts and specific technical outcomes are not assumed."
-    },
+    "scenario": null,
     "compact": false,
     "optionsHeading": "An operational improvement or company growth?",
     "commitmentsHeading": "Test the economics and the intended improvement.",
