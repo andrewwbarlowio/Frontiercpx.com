@@ -1,2 +1,3 @@
+# Archived source tree only; scripts/customer-site.mjs generates the deployed robots.txt in dist/.
 User-agent: *
 Disallow: /
