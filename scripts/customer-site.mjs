@@ -4,11 +4,11 @@ import {editorialPage, editorialPhoto, naturalFundingImages} from './editorial-s
 import {peopleImage} from './people-imagery.mjs';
 import fs from 'node:fs';import path from 'node:path';import {renderSupporting} from './customer-content.mjs';import {processStrip} from './process.mjs';import {renderInformation} from './information.mjs';import {renderCredibility} from './credibility.mjs';import {renderAdvisory} from './services.mjs';import {validateContent} from './validate-content.mjs';
 // Only actual Vercel production builds are indexable; previews and local builds fail closed.
-const searchVisibility=process.env.VERCEL_ENV==='production'&&process.env.SEARCH_VISIBILITY!=='off';
 const excludedRoutes=new Set(['/404','/destination','/ventures','/crypto','/client-login','/forgot-password']);
 const indexableRoute=(route,status)=>status===200&&!excludedRoutes.has(route);
-const publicRobots='User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /route-inventory.json\n\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: CCBot\nUser-agent: Google-Extended\nDisallow: /\n\nSitemap: https://frontiercpx.com/sitemap.xml\n';
-export async function renderSite(root,out){
+const publicRobots='User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /route-inventory.json\n\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: CCBot\nDisallow: /\n\nSitemap: https://frontiercpx.com/sitemap.xml\n';
+export async function renderSite(root,out,{env=process.env}={}){
+const searchVisibility=env.VERCEL_ENV==='production'&&env.SEARCH_VISIBILITY!=='off';
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8')),data=read('content/customer-journeys.json'),art=read('content/solution-imagery.json'),services=read('content/advisory-services.json'),locations=read('content/locations.json');
 validateContent(data,services);
 const products=read('content/funding-products.json'),editorial=read('content/funding-editorial.json');
