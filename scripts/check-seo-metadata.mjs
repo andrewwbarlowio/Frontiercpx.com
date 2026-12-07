@@ -18,6 +18,7 @@ for (const r of routes) {
   assert.equal(one(/<meta property="og:title" content="([^"]+)">/g,'OG title'),title,r.route);
   assert.equal(one(/<meta name="twitter:title" content="([^"]+)">/g,'Twitter title'),title,r.route);
   assert.equal(one(/<meta property="og:description" content="([^"]+)">/g,'OG description'),description,r.route);
+  assert.equal(one(/<meta name="twitter:description" content="([^"]+)">/g,'Twitter description'),description,r.route);
   assert.equal(one(/<meta property="og:url" content="([^"]+)">/g,'OG URL'),canonical,r.route);
   assert(html.includes('rel="icon" href="'+brandMark+'"'),r.route+': favicon');
   const publicPage=publicUrls.has(canonicalUrl(r.route));
@@ -51,6 +52,7 @@ for (const r of routes) {
     assert(blocks.some(b=>b['@graph'].some(x=>x['@type']==='BreadcrumbList')),r.route+': visible breadcrumb markup');
   }
   if(r.route==='/') {
+    assert.equal(homeTitle,'Frontier Capital Partners | Business Funding & Capital Solutions');
     assert.equal(title,homeTitle.replaceAll('&','&amp;'));
     assert.equal(description,homeDescription);
     assert(html.includes('Frontier Capital Partners works with owners'));
@@ -58,6 +60,7 @@ for (const r of routes) {
     const graph=blocks[0]['@graph'];
     const org=graph.find(x=>x['@type']==='Organization'), website=graph.find(x=>x['@type']==='WebSite');
     assert.equal(org.name,brandName);
+    assert.equal(org.description,homeDescription);
     assert.equal(org.url,canonical);
     assert.equal(website.name,brandName);
     assert.equal(website.url,canonical);
