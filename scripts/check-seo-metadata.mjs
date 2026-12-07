@@ -68,5 +68,18 @@ for (const r of routes) {
 }
 assert.equal(eligiblePages,urls.length);
 assert(fs.existsSync(path.join(out,brandMark)));
+for(const [name,n,rel] of [['favicon-16x16.png',16,'icon'],['favicon-32x32.png',32,'icon'],['favicon-48x48.png',48,'icon'],['apple-touch-icon.png',180,'apple-touch-icon']]) {
+  const url='/assets/brand/'+name;
+  const bytes=fs.readFileSync(path.join(out,url));
+  assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a',name+': PNG signature');
+  assert.equal(bytes.readUInt32BE(16),n,name+': width');
+  assert.equal(bytes.readUInt32BE(20),n,name+': height');
+  for(const r of routes) {
+    const html=fs.readFileSync(path.join(out,r.file),'utf8');
+    assert(html.includes('rel="'+rel+'" href="'+url+'"'),r.route+': '+name);
+    assert(!html.includes('rel="icon" href="/assets/brand/bull-navy.svg"'),r.route+': no legacy bull favicon');
+  }
+}
+
 const duplicates=map=>[...map.values()].filter(x=>x.length>1);
 console.log(JSON.stringify({seoAudit:'pass',eligiblePages,breadcrumbPages,duplicateTitleGroups:duplicates(titleMap),duplicateDescriptionGroups:duplicates(descriptionMap)},null,2));
