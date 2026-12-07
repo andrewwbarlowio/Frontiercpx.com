@@ -1,8 +1,8 @@
 // Search identity shared by HTML, social metadata and JSON-LD.
 export const origin = 'https://frontiercpx.com';
 export const brandName = 'Frontier Capital Partners';
-export const homeTitle = 'Frontier Capital Partners | Business Funding & Capital Advisory';
-export const homeDescription = 'Helping business owners, founders and leadership teams access funding, prepare for investment and deliver their growth ambitions.';
+export const homeTitle = 'Frontier Capital Partners | Business Funding & Capital Solutions';
+export const homeDescription = 'Frontier Capital Partners connects ambitious businesses with capital, providing access to a network of funding partners and the expertise to support their growth.';
 export const brandMark = '/assets/brand/frontier-mark.svg';
 export const canonicalUrl = route => origin + (route === '/' ? '' : route);
 export const searchTitle = (title, canonical) => canonical === '/' ? homeTitle : title + ' | ' + brandName;
