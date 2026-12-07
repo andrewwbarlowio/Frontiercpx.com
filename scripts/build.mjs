@@ -8,5 +8,6 @@ const inventory=JSON.parse(fs.readFileSync(path.join(out,'route-inventory.json')
 const formRoutes=inventory.filter(r=>fs.readFileSync(path.join(out,r.file),'utf8').includes('class="enquiry-form"')).map(r=>r.route).sort();
 fs.writeFileSync(path.join(root,'lib/generated-form-routes.json'),JSON.stringify(formRoutes,null,2)+'\n');
 await import('./check.mjs');
+await import('./check-seo-metadata.mjs');
 // Exercise both production and preview policies even when this deployment is a preview.
 await import('./check-search-visibility.mjs');
